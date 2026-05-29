@@ -1,0 +1,6 @@
+{
+  "name": "CalmConnect",
+  "description": "A native, secure and private mental health support platform connecting peers and counsellors with self-care tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

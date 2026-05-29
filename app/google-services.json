@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026333364647",
+    "project_id": "calmconnect-android",
+    "storage_bucket": "calmconnect-android.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026333364647:android:d1c8ecfd8a7b0ca947e682",
+        "android_client_info": {
+          "package_name": "com.calmconnect.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWl77xWrP720KyNw1vtt4m6nx9YSom3uY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
